@@ -31,3 +31,16 @@ Looking more in-depth at the reactions and loads applied to the truss, here is a
 
 <img width="1809" height="783" alt="image" src="https://github.com/user-attachments/assets/3d53c808-06d4-4c78-9055-38b73ca0b48e" />
 
+Below, calculations are shown to find the dimensions/angles of the members within the truss, as well as the load distribution.
+
+<img width="1324" height="632" alt="image" src="https://github.com/user-attachments/assets/4b8c1e19-3c98-486f-8b7f-2e328f74b251" />
+<img width="1898" height="1534" alt="image" src="https://github.com/user-attachments/assets/374a9b54-3d42-4482-830d-6dcce85f5381" />
+
+In order to gauge the magnitudes of these forces/loads, here is an analysis of the support reactions:
+
+<img width="1188" height="440" alt="image" src="https://github.com/user-attachments/assets/4384dbd9-9992-4849-ae12-88edc0bc350c" />
+
+With these support reaction magnitudes, the magnitudes of the forces within each member of the truss can be determined. For instance, a free-body diagram and member force analysis at joint A of the truss can be seen below:
+
+
+
