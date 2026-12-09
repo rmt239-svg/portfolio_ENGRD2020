@@ -56,6 +56,8 @@ The total truss mass/weight were calculated using these properties:
 Below, the stress and buckling analysis and vertical deflection calculations are shown, as well as the final truss design FBD.
 
 <img width="1114" height="1686" alt="image" src="https://github.com/user-attachments/assets/2c75d261-7976-4421-8773-d518f1982b99" />
+<img width="1723" height="776" alt="image" src="https://github.com/user-attachments/assets/27c809bf-ff24-4032-849a-58c32466eaf7" />
+
 
 Lastly, this truss can be classified as rigid as shown below:
 <img width="1154" height="559" alt="image" src="https://github.com/user-attachments/assets/351d6638-9f5a-40dd-97bf-9748cb902b28" />
