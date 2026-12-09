@@ -42,5 +42,12 @@ In order to gauge the magnitudes of these forces/loads, here is an analysis of t
 
 With these support reaction magnitudes, the magnitudes of the forces within each member of the truss can be determined. For instance, a free-body diagram and member force analysis at joint A of the truss can be seen below:
 
+<img width="1155" height="691" alt="image" src="https://github.com/user-attachments/assets/456f043f-8dc9-427d-8ca2-2ac2b0b84655" />
+<img width="1896" height="1084" alt="image" src="https://github.com/user-attachments/assets/bc58778c-94ee-4400-93fd-da63fbb8cb75" />
+
+In the above calculations, the member force calculations for the following joints after joint A were calculated using the JHU Truss Simulator Automation tool (ei.jhu.edu/truss-simulator) which solves net force equations in the x and y directions simultaneously for all 9 pins through an 18x18 matrix, using the same fundamental method shown for joint A.
+
+
+
 
 
