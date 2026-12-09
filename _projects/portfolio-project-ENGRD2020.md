@@ -47,6 +47,19 @@ With these support reaction magnitudes, the magnitudes of the forces within each
 
 In the above calculations, the member force calculations for the following joints after joint A were calculated using the JHU Truss Simulator Automation tool (ei.jhu.edu/truss-simulator) which solves net force equations in the x and y directions simultaneously for all 9 pins through an 18x18 matrix, using the same fundamental method shown for joint A.
 
+As for the material properties and geometry in this design, a square hollow structural section (HSS) was utilized. More properties can be seen below:
+<img width="1689" height="1273" alt="image" src="https://github.com/user-attachments/assets/589ff533-bf33-4a62-9a62-b1b43071ba71" />
+
+The total truss mass/weight were calculated using these properties:
+<img width="1272" height="722" alt="image" src="https://github.com/user-attachments/assets/46814a21-135f-4164-bc4b-53f411da1d83" />
+
+Below, the stress and buckling analysis and vertical deflection calculations are shown, as well as the final truss design FBD.
+
+<img width="1114" height="1686" alt="image" src="https://github.com/user-attachments/assets/2c75d261-7976-4421-8773-d518f1982b99" />
+
+Lastly, this truss can be classified as rigid as shown below:
+<img width="1154" height="559" alt="image" src="https://github.com/user-attachments/assets/351d6638-9f5a-40dd-97bf-9748cb902b28" />
+
 
 
 
