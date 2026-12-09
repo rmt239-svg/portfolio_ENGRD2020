@@ -22,5 +22,12 @@ An initial sketch of my bridge-truss design is shown below. My design includes t
 
 Looking more specifically at one of the trusses, here is my proposed geometry and dimensioned engineering drawing.
 
-<img width="1450" height="610" alt="image" src="https://github.com/user-attachments/assets/f6910820-a7c0-40c0-a128-898de2e96b81" />
+<img width="1184" height="521" alt="image" src="https://github.com/user-attachments/assets/c8cebd78-2358-42cf-aed5-be8d9c4276d1" />
+
+
+Within this design, the left-most support is a pin-support and the right-most support is a roller support.
+
+Looking more in-depth at the reactions and loads applied to the truss, here is a free-body diagram of the truss:
+
+<img width="1809" height="783" alt="image" src="https://github.com/user-attachments/assets/3d53c808-06d4-4c78-9055-38b73ca0b48e" />
 
