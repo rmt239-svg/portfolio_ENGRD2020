@@ -62,6 +62,15 @@ Below, the stress and buckling analysis and vertical deflection calculations are
 Lastly, this truss can be classified as rigid as shown below:
 <img width="1154" height="559" alt="image" src="https://github.com/user-attachments/assets/351d6638-9f5a-40dd-97bf-9748cb902b28" />
 
+All in all, this bridge design safely supports the 30.0 kN pedestrian live load as each truss supports 15.0 kN of the live load in addition to the 1.34 kN of each truss' own weight. The truss design is composed of a square HSS 45 mm x 45 mm x 2.5 mm cross section with the material being ASTM A36 steel. This achieves a total mass of 273.6 kg for both trusses combined and a midspan deflection of 2.86 mm (less than the 25.0 mm vertical deflection limit). The minimum Euler buckling factor of safety was also found to have a minimum value of 2.30 (along the top 3.0 m chord GH), which is greater than the minimum factor of safety requirement of 2.0.
+
+In terms of design iterations, the first iteration of this design involved a smaller cross-sectional area and smaller total mass across both trusses.
+
+The first iteration was performed with HSS 35 mm x 35 mm x 2.5 mm, which led to a two-truss total mass of 209.2 kg, factor of safety of 1.60, and vertical deflection of 3.21mm. Clearly, this first design iteration didn't satisfy the factor of safety requirement (greater than or equal to 2.0) or the vertical deflection requirement (less than or equal to 25.0 mm).
+
+Thus, this second design iteration with the HSS 45 mm x 45 mm x 2.5 mm cross section fully satisfies all requirements of this bridge design while spanning 12.0 m, having a vertical truss height of 2.0 - 3.0 m, and adequately supporting the pedestrian live load of 30.0 kN across both trusses of the bridge design. All this is satisfied along with the minimum factor of safety requirement of 2.0 and maximum vertical deflection requirement of 25.0 mm.
+
+In terms of real-world implementation and engineering recommendations, this design analysis doesn't cover the possibility of "horizontal" deflection in the event of wind or other strong natural forces being applied to the bridge in the horizontal (x) direction. So, further analysis can be done to evaluate the structural integrity of this design in that direction.
 
 
 
