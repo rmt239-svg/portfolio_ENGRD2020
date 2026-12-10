@@ -26,9 +26,9 @@ permalink: /:categories/:title/
 collections:
   pages:
     output: true
-  projects:
+  projects: portfolio
     output: true
-    permalink: /:collection/:path/
+    permalink: /_projects/portfolio
 
 # Markdown
 markdown: kramdown
