@@ -71,7 +71,7 @@ All in all, this bridge design safely supports the 30.0 kN pedestrian live load 
 
 In terms of design iterations, the first iteration of this design involved a smaller cross-sectional area and smaller total mass across both trusses.
 
-The first iteration was performed with HSS 40 mm x 40 mm x 2.5 mm, which led to a two-truss total mass of 209.2 kg, factor of safety of 1.60, and vertical deflection of 3.21mm. Clearly, this first design iteration didn't satisfy the factor of safety requirement (greater than or equal to 2.0) or the vertical deflection requirement (less than or equal to 25.0 mm).
+The first iteration was performed with HSS 40 mm x 40 mm x 2.5 mm, which led to a two-truss total mass of 241.4 kg, factor of safety of 1.60, and vertical deflection of 3.21mm. Clearly, this first design iteration didn't satisfy the factor of safety requirement (greater than or equal to 2.0), though it did satisfy the vertical deflection requirement (less than or equal to 25.0 mm).
 
 Thus, this second design iteration with the HSS 45 mm x 45 mm x 2.5 mm cross section fully satisfies all requirements of this bridge design while spanning 12.0 m, having a vertical truss height of 2.0 - 3.0 m, and adequately supporting the pedestrian live load of 30.0 kN across both trusses of the bridge design. All this is satisfied along with the minimum factor of safety requirement of 2.0 and maximum vertical deflection requirement of 25.0 mm.
 
