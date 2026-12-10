@@ -5,13 +5,12 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
-
 # Site Settings
 title                    : Rohan Tonmoy
 name                     : Rohan Tonmoy
-# One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-description              : "Biomedical engineering student at Cornell. [What you like working on.]"
+description              : "Biomedical engineering student at Cornell University."
+url                      : "https://rmt239-svg.github.io"
+baseurl                  : "/portfolio_ENGRD2020"
 
 # Theme and Style
 theme: jekyll-theme-minimal
@@ -26,9 +25,9 @@ permalink: /:categories/:title/
 collections:
   pages:
     output: true
-  projects: portfolio
+  projects:
     output: true
-    permalink: /_projects/portfolio
+    permalink: /projects/:name/
 
 # Markdown
 markdown: kramdown
@@ -37,15 +36,12 @@ kramdown:
 
 # Plugins (previously gems:)
 plugins:
-  - jekyll-feed
+- jekyll-feed
 
 # Files that live in this repository but are never published to the web.
-# Setting this replaces Jekyll's own default list, so the Gemfile and vendor
-# entries below are the defaults kept in place, not new ones.
 exclude:
-  - README.md
-  - assets/readme/
-  - Gemfile
-  - Gemfile.lock
-  - vendor/
-
+- README.md
+- assets/readme/
+- Gemfile
+- Gemfile.lock
+- vendor/
