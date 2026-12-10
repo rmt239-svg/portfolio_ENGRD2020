@@ -2,8 +2,7 @@
 layout: project
 title: "ENGRD 2020: Lightweight Pedestrian Gorge Bridge"
 description: "Structural truss design involving static equilibrium, buckling, and virtual-work deflection analysis for a 12.0 m-spanning pedestrian bridge in Ithaca."
-image: <img width="558" height="356" alt="Screenshot 2026-12-09 at 7 43 37 PM" src="https://github.com/user-attachments/assets/e807fca4-868f-4a28-9a93-5b07823f9456" />
-
+image: src="https://github.com/user-attachments/assets/e807fca4-868f-4a28-9a93-5b07823f9456" />
 
 ---
 
