@@ -2,7 +2,8 @@
 layout: project
 title: "ENGRD 2020: Lightweight Pedestrian Gorge Bridge"
 description: "Structural truss design involving static equilibrium, buckling, and virtual-work deflection analysis for a 12.0 m-spanning pedestrian bridge in Ithaca."
-image: "https://github.com/user-attachments/assets/c8cebd78-2358-42cf-aed5-be8d9c4276d1"
+image: <img width="1952" height="1392" alt="image" src="https://github.com/user-attachments/assets/3d61acdd-5e47-4c1d-aeee-3cdcba062870" />
+
 ---
 
 **Portfolio Assignment - Rohan Tonmoy**
